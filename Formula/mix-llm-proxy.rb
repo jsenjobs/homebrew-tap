@@ -1,9 +1,9 @@
 class MixLlmProxy < Formula
   desc "Unified local LLM gateway with failover and terminal UI"
   homepage "https://github.com/jsenjobs/mix_llm_proxy"
-  url "https://github.com/jsenjobs/mix_llm_proxy/releases/download/v0.1.4/mix-llm-proxy-aarch64-apple-darwin.tar.gz"
-  sha256 "b3ce38bef303c54eac19109d4629766abace8b2675e9d7a6703da316770fca0f"
-  version "0.1.4"
+  url "https://github.com/jsenjobs/mix_llm_proxy/releases/download/v0.1.5/mix-llm-proxy-aarch64-apple-darwin.tar.gz"
+  sha256 "09ed7ac0e9fffebe1db873711ea3e4a76f447498a6d58db7628f2f55cfedfa49"
+  version "0.1.5"
   license "MIT"
 
   depends_on :macos
