@@ -7,10 +7,10 @@ class MixLlmProxy < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/jsenjobs/mix_llm_proxy/releases/download/v0.1.14/mix-llm-proxy-aarch64-apple-darwin.tar.gz"
-      sha256 "6c8f7063ede474fbb0f090a6a5fe7fd4ca51466603448487ff876ef24521ace7"
+      sha256 "2789c6c3db7c9c00b1ac41ce4f02b5fe0683a0f5ef0ab3ae24ec4c8b1ca9d48a"
     else
       url "https://github.com/jsenjobs/mix_llm_proxy/releases/download/v0.1.14/mix-llm-proxy-x86_64-apple-darwin.tar.gz"
-      sha256 "0d7fae28d45f4655145aa2ece89da2c338b3002720db2cac1dcc87c6a35d54bd"
+      sha256 "f90d88b0be12ad653578c70d56fe860327141173145f1bdbefa3b9bdc704b70b"
     end
   end
 
