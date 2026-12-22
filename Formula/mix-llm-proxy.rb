@@ -1,13 +1,20 @@
 class MixLlmProxy < Formula
   desc "Unified local LLM gateway with failover and terminal UI"
   homepage "https://github.com/jsenjobs/mix_llm_proxy"
-  url "https://github.com/jsenjobs/mix_llm_proxy/releases/download/v0.1.12/mix-llm-proxy-aarch64-apple-darwin.tar.gz"
-  sha256 "ef985dc12f1c8307fd663b2e846bcbcafb37aa89cc46f6502cd2fc75d501f530"
-  version "0.1.12"
+  version "0.1.14"
   license "MIT"
 
+  on_macos do
+    if Hardware::CPU.arm?
+      url "https://github.com/jsenjobs/mix_llm_proxy/releases/download/v0.1.14/mix-llm-proxy-aarch64-apple-darwin.tar.gz"
+      sha256 "6c8f7063ede474fbb0f090a6a5fe7fd4ca51466603448487ff876ef24521ace7"
+    else
+      url "https://github.com/jsenjobs/mix_llm_proxy/releases/download/v0.1.14/mix-llm-proxy-x86_64-apple-darwin.tar.gz"
+      sha256 "0d7fae28d45f4655145aa2ece89da2c338b3002720db2cac1dcc87c6a35d54bd"
+    end
+  end
+
   depends_on :macos
-  depends_on arch: :arm64
 
   def install
     bin.install "mix-llm-proxy"
